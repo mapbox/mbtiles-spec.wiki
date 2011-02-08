@@ -1,7 +1,7 @@
 ### Writing
 
 #### 1.1 Compliant
-* python: [gdal2mb](https://github.com/mapbox/gdal2mb)
+* python: [raster2mb](https://github.com/mapbox/raster2mb)
 
 #### Unknown
 * c: [mb_tiles_importer](https://github.com/mapbox/mb_tiles_importer)
