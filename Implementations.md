@@ -1,9 +1,12 @@
 ### Writing
 
-* objc: [MapDBImporter](https://github.com/mapbox/MapDBImporter)
-* c: [mb_tiles_importer](https://github.com/mapbox/mb_tiles_importer)
+#### 1.1 Compliant
 * python: [gdal2mb](https://github.com/mapbox/gdal2mb)
+
+#### Unknown
+* c: [mb_tiles_importer](https://github.com/mapbox/mb_tiles_importer)
 * js: [TileMill](http://developmentseed.github.com/TileMill/)
+* objc: [MapDBImporter](https://github.com/mapbox/MapDBImporter)
 
 ### Reading
 
