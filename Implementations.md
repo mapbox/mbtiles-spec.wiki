@@ -13,4 +13,4 @@
 * [MapBox for iPad](http://mapbox.com/ipad)
 * [Maps on a Stick](http://mapbox.com/tools/maps-stick)
 * [TileCache](http://tilecache.org/) >= 2.11
-* [route-me](https://github.com/route-me/route-me) - using the `RMMBTilesTileSource` class
+* [route-me](https://github.com/route-me/route-me) - using the `RMMBTilesTileSource` connector
