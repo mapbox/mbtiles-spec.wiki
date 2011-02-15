@@ -1,16 +1,14 @@
-### Writing
+## 1.1 Compliant
+* python: [raster2mb](https://github.com/mapbox/raster2mb) (write)
 
-#### 1.1 Compliant
-* python: [raster2mb](https://github.com/mapbox/raster2mb)
+## Unknown
+* cpp: [mbutil](https://github.com/mapbox/mbutil) (read/write)
+* objc: [MapDBImporter](https://github.com/mapbox/MapDBImporter) (write)
 
-#### Unknown
-* c: [mb_tiles_importer](https://github.com/mapbox/mb_tiles_importer)
-* js: [TileMill](http://developmentseed.github.com/TileMill/)
-* objc: [MapDBImporter](https://github.com/mapbox/MapDBImporter)
+# Applications
 
-### Reading
-
-* [MapBox for iPad](http://mapbox.com/ipad)
-* [Maps on a Stick](http://mapbox.com/tools/maps-stick)
-* [TileCache](http://tilecache.org/) >= 2.11
-* [route-me](https://github.com/route-me/route-me) - using the `RMMBTilesTileSource` connector
+* [MapBox for iPad](http://mapbox.com/ipad) (reading)
+* [Maps on a Stick](http://mapbox.com/tools/maps-stick) (reading)
+* js: [TileMill](http://developmentseed.github.com/TileMill/) (write)
+* python: [TileCache](http://tilecache.org/) >= 2.11 (read)
+* objc: [route-me](https://github.com/route-me/route-me) - using the `RMMBTilesTileSource` connector (read)
