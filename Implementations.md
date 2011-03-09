@@ -1,8 +1,8 @@
 ## 1.1 Compliant
 * python: [raster2mb](https://github.com/mapbox/raster2mb) (write)
+* python: [mbutil](https://github.com/mapbox/mbutil) (read/write)
 
 ## Unknown
-* cpp: [mbutil](https://github.com/mapbox/mbutil) (read/write)
 * objc: [MapDBImporter](https://github.com/mapbox/MapDBImporter) (write)
 
 # Applications
