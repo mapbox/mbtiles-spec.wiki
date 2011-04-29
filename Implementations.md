@@ -7,6 +7,8 @@
 ## Unknown
 * objc: [MapDBImporter](https://github.com/mapbox/MapDBImporter) (write)
 * java/android: [MBTilesDroidSpitter](https://github.com/djcoin/MBTilesDroidSpitter) ([example](https://github.com/djcoin/MBTilesDroidSpitterExampleSimple)) (read)
+* objc/iPhone: [Maptual](http://maptual.com/) (read)
+* java/Android: [Locus](http://locus.asamm.cz/) (read)
 
 # Applications
 
