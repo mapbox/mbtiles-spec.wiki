@@ -15,5 +15,4 @@
 * [MapBox for iPad](http://mapbox.com/ipad) (reading)
 * [Maps on a Stick](http://mapbox.com/tools/maps-stick) (reading)
 * js: [TileMill](http://developmentseed.github.com/TileMill/) (write)
-* python: [TileCache](http://tilecache.org/) >= 2.11 (read)
 * objc: [route-me](https://github.com/route-me/route-me) - using the `RMMBTilesTileSource` connector ([example](https://github.com/mapbox/mbtiles-ios-example)) (read)
