@@ -2,6 +2,7 @@
 * python: [raster2mb](https://github.com/mapbox/raster2mb) (write)
 * python: [mbutil](https://github.com/mapbox/mbutil) (read/write)
 * python: [landez](https://github.com/makinacorpus/landez) (write) (uses mbutil)
+* python: [TileStache](http://tilestache.org/) ([code](https://github.com/migurski/TileStache/blob/master/TileStache/MBTiles.py)) (read/write) - a full, high-quality tile server
 * [Arc2Earth](http://www.arc2earth.com/) (write)
 
 ## Unknown
