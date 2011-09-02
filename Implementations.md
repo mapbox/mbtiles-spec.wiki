@@ -14,7 +14,8 @@
 
 # Applications
 
-* [MapBox for iPad](http://mapbox.com/ipad) (reading)
-* [Maps on a Stick](http://mapbox.com/tools/maps-stick) (reading)
+* [MapBox for iPad](http://mapbox.com/ipad) (read)
+* [Maps on a Stick](http://mapbox.com/tools/maps-stick) (read)
 * js: [TileMill](http://developmentseed.github.com/TileMill/) (write)
 * objc: [route-me](https://github.com/route-me/route-me) - using the `RMMBTilesTileSource` connector ([example](https://github.com/mapbox/mbtiles-ios-example)) (read)
+* [TileMill OS X](https://github.com/mapbox/tilemill/archives/master) QuickLook & Spotlight plugins (read)
