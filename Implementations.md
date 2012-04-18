@@ -1,6 +1,7 @@
 ## 1.1 Compliant
 * [MapBox Hosting](http://mapbox.com/hosting)
 * [TileStream](http://github.com/mapbox/tilestream)
+* [MapBox iOS SDK](https://github.com/mapbox/mapbox-ios-sdk) ([example](https://github.com/mapbox/mapbox-ios-example)
 * [GDAL](http://www.gdal.org/frmt_mbtiles.html)
 * python: [raster2mb](https://github.com/mapbox/raster2mb) (write)
 * python: [mbutil](https://github.com/mapbox/mbutil) (read/write)
@@ -23,5 +24,4 @@
 
 * [MapBox for iPad](http://mapbox.com/ipad) (read)
 * js: [TileMill](http://developmentseed.github.com/TileMill/) (write)
-* objc: [route-me](https://github.com/route-me/route-me) - using the `RMMBTilesTileSource` connector ([example](https://github.com/mapbox/mbtiles-ios-example)) (read)
 * [TileMill OS X](https://github.com/mapbox/tilemill/downloads) QuickLook & Spotlight plugins (read)
