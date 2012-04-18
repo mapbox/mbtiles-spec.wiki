@@ -1,7 +1,7 @@
 ## 1.1 Compliant
 * [MapBox Hosting](http://mapbox.com/hosting)
 * [TileStream](http://github.com/mapbox/tilestream)
-* [MapBox iOS SDK](https://github.com/mapbox/mapbox-ios-sdk) ([example](https://github.com/mapbox/mapbox-ios-example)
+* [MapBox iOS SDK](https://github.com/mapbox/mapbox-ios-sdk) ([example](https://github.com/mapbox/mapbox-ios-example))
 * [GDAL](http://www.gdal.org/frmt_mbtiles.html)
 * python: [raster2mb](https://github.com/mapbox/raster2mb) (write)
 * python: [mbutil](https://github.com/mapbox/mbutil) (read/write)
