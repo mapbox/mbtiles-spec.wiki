@@ -20,6 +20,7 @@
 * Windows compatible viewer: [MBTilesViewer](http://viswaug.wordpress.com/2011/06/28/mbtilesviewer/) (read)
 * java/Android: [Nutiteq SDK](http://www.nutiteq.com/android-mapping-api-sdk)
 * Python: [MBTiles-Extractor](https://github.com/pbarry/MBTiles-extractor)
+* Java/Processing: [Unfolding](http://unfoldingmaps.org) (read) ([example](https://github.com/tillnagel/unfolding/blob/master/examples/de/fhpotsdam/unfolding/examples/MBTilesMapApp.java))
 
 # Applications
 
