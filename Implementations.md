@@ -8,8 +8,9 @@
 * python: [landez](https://github.com/makinacorpus/landez) (read/write) (uses mbutil)
 * python: [TileStache](http://tilestache.org/) ([code](https://github.com/migurski/TileStache/blob/master/TileStache/MBTiles.py)) (read/write) - a full, high-quality tile server
 * python: [TileCloud](https://github.com/twpayne/tilecloud)
-* [Arc2Earth](http://www.arc2earth.com/) (write)
+* proprietary: [Arc2Earth](http://www.arc2earth.com/) (write)
 * python: [mapproxy](http://mapproxy.org/) ([announcement](http://mapproxy.org/blog/new-mapproxy-1.2.0-release/)) (read/write)
+* proprietary: [maperitive](http://maperitive.net/) (write)
 
 ## Others
 * python/Django: [django-mbtiles](https://github.com/makinacorpus/django-mbtiles/)
