@@ -7,12 +7,14 @@
 * python: [mbutil](https://github.com/mapbox/mbutil) (read/write)
 * python: [landez](https://github.com/makinacorpus/landez) (read/write) (uses mbutil)
 * python: [TileStache](http://tilestache.org/) ([code](https://github.com/migurski/TileStache/blob/master/TileStache/MBTiles.py)) (read/write) - a full, high-quality tile server
+* python: [python-mbtiles](https://github.com/perrygeo/python-mbtiles)
 * python: [TileCloud](https://github.com/twpayne/tilecloud)
 * proprietary: [Arc2Earth](http://www.arc2earth.com/) (write)
 * python: [mapproxy](http://mapproxy.org/) ([announcement](http://mapproxy.org/blog/new-mapproxy-1.2.0-release/)) (read/write)
 * proprietary: [maperitive](http://maperitive.net/) (write)
 
 ## Others
+* ruby: [silent_cartographer](https://github.com/jwhitehorn/silent_cartographer)
 * python/Django: [django-mbtiles](https://github.com/makinacorpus/django-mbtiles/)
 * objc: [MapDBImporter](https://github.com/mapbox/MapDBImporter) (write)
 * java/android: [MBTilesDroidSpitter](https://github.com/djcoin/MBTilesDroidSpitter) ([example](https://github.com/djcoin/MBTilesDroidSpitterExampleSimple)) (read)
