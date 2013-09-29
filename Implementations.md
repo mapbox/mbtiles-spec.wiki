@@ -29,6 +29,6 @@
 * PHP: [TilePhlox](https://github.com/John5/TilePhlox)
 # Applications
 
-* [MapBox for iPad](http://mapbox.com/ipad) (read)
+* [MapBox for iPad](http://mapbox.com/ipad) (read) ( MapBox for iPad has been deprecated ! )
 * js: [TileMill](http://developmentseed.github.com/TileMill/) (write)
 * [TileMill OS X](https://github.com/mapbox/tilemill/downloads) QuickLook & Spotlight plugins (read)
