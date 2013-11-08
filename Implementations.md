@@ -24,6 +24,7 @@
 * java/Android: [Nutiteq SDK](http://www.nutiteq.com/android-mapping-api-sdk)
 * Python: [MBTiles-Extractor](https://github.com/pbarry/MBTiles-extractor)
 * Java/Processing: [Unfolding](http://unfoldingmaps.org) (read) ([example](https://github.com/tillnagel/unfolding/blob/master/examples/de/fhpotsdam/unfolding/examples/MBTilesMapApp.java))
+* PHP: [tileserver-php](https://github.com/klokantech/tileserver-php)
 * PHP: [MBTiles-PHP](https://github.com/infostreams/mbtiles-php)
 * PHP: [PHP-MBTiles-Server](https://github.com/bmcbride/PHP-MBTiles-Server)
 * PHP: [TilePhlox](https://github.com/John5/TilePhlox)
