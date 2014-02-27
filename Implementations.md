@@ -33,6 +33,9 @@
 
 # Applications
 
-* [MapBox for iPad](http://mapbox.com/ipad) (read) ( MapBox for iPad has been deprecated ! )
 * js: [TileMill](http://developmentseed.github.com/TileMill/) (write)
 * [TileMill OS X](https://github.com/mapbox/tilemill/downloads) QuickLook & Spotlight plugins (read)
+
+# Websites
+
+* [MapTiler](http://www.maptiler.com/)
