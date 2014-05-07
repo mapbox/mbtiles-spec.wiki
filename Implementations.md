@@ -13,6 +13,7 @@
 * python: [mapproxy](http://mapproxy.org/) ([announcement](http://mapproxy.org/blog/new-mapproxy-1.2.0-release/)) (read/write)
 * proprietary: [maperitive](http://maperitive.net/) (write)
 * PHP: [mbtiles-generator](https://github.com/HTML24/mbtiles-generator) (read/write)
+* python [mbtiles2s3](https://github.com/MinnPost/mbtiles2s3)
 
 ## Others
 * ruby: [silent_cartographer](https://github.com/jwhitehorn/silent_cartographer)
