@@ -38,6 +38,7 @@
 * js: [TileMill](http://developmentseed.github.com/TileMill/) (write)
 * [TileMill OS X](https://github.com/mapbox/tilemill/downloads) QuickLook & Spotlight plugins (read)
 * [Portable Basemap Server](https://geopbs.codeplex.com/) An easy to use WPF application and has implemented map tile part of Esri’s “GeoServices REST Specification” and OGC WMTS specification (read/write)
+* C++: [osgEarth](http://osgearth.org/) (read)
 
 # Websites
 
