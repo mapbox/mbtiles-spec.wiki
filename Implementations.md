@@ -14,6 +14,7 @@
 * proprietary: [maperitive](http://maperitive.net/) (write)
 * PHP: [mbtiles-generator](https://github.com/HTML24/mbtiles-generator) (read/write)
 * python [mbtiles2s3](https://github.com/MinnPost/mbtiles2s3)
+* objc: [osm2mbtiles](https://github.com/rpcarver/osm2mbtiles)
 
 ## Others
 * ruby: [silent_cartographer](https://github.com/jwhitehorn/silent_cartographer)
