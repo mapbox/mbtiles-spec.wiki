@@ -23,6 +23,7 @@
 * java/android: [MBTilesDroidSpitter](https://github.com/djcoin/MBTilesDroidSpitter) ([example](https://github.com/djcoin/MBTilesDroidSpitterExampleSimple)) (read)
 * objc/iPhone: [Maptual](http://maptual.com/) (read)
 * java/Android: [Locus](http://locus.asamm.cz/) (read)
+* java/Android: [MapIt](http://mapit-gis.com) (read)
 * Windows compatible viewer: [MBTilesViewer](http://viswaug.wordpress.com/2011/06/28/mbtilesviewer/) (read)
 * java/Android: [Nutiteq SDK](http://www.nutiteq.com/android-mapping-api-sdk)
 * Python: [MBTiles-Extractor](https://github.com/pbarry/MBTiles-extractor)
