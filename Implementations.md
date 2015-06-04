@@ -9,6 +9,7 @@
 * python: [TileStache](http://tilestache.org/) ([code](https://github.com/migurski/TileStache/blob/master/TileStache/MBTiles.py)) (read/write) - a full, high-quality tile server
 * python: [python-mbtiles](https://github.com/perrygeo/python-mbtiles)
 * python: [TileCloud](https://github.com/twpayne/tilecloud)
+* python: [servembtiles](https://github.com/monkut/servembtiles) a pure python3 wsgi application for serving MBTiles.
 * proprietary: [Arc2Earth](http://www.arc2earth.com/) (write)
 * python: [mapproxy](http://mapproxy.org/) ([announcement](http://mapproxy.org/blog/new-mapproxy-1.2.0-release/)) (read/write)
 * proprietary: [maperitive](http://maperitive.net/) (write)
