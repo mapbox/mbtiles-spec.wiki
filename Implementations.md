@@ -1,5 +1,5 @@
 ## 1.1 Compliant
-* [MapBox](http://mapbox.com)
+* [Mapbox](http://mapbox.com)
 * [TileStream](http://github.com/mapbox/tilestream)
 * [MapBox iOS SDK](https://github.com/mapbox/mapbox-ios-sdk) ([example](https://github.com/mapbox/mapbox-ios-example))
 * [GDAL](http://www.gdal.org/frmt_mbtiles.html)
