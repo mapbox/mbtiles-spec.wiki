@@ -4,6 +4,7 @@
 * [Mapbox iOS SDK](https://github.com/mapbox/mapbox-ios-sdk) ([example](https://github.com/mapbox/mapbox-ios-example))
 * [GDAL](http://www.gdal.org/frmt_mbtiles.html)
 * python: [raster2mb](https://github.com/mapbox/raster2mb) (write)
+* python: [rio-mbtiles](https://github.com/mapbox/rio-mbtiles) (write)
 * python: [mbutil](https://github.com/mapbox/mbutil) (read/write)
 * python: [landez](https://github.com/makinacorpus/landez) (read/write) (uses mbutil)
 * python: [TileStache](http://tilestache.org/) ([code](https://github.com/migurski/TileStache/blob/master/TileStache/MBTiles.py)) (read/write) - a full, high-quality tile server
