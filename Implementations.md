@@ -46,6 +46,7 @@
 * [Portable Basemap Server](https://geopbs.codeplex.com/) An easy to use WPF application and has implemented map tile part of Esri’s “GeoServices REST Specification” and OGC WMTS specification (read/write)
 * C++: [osgEarth](http://osgearth.org/) (read)
 * iOS/Android/Web: [Fulcrum- mobile field data collection](http://www.fulcrumapp.com/) (read)
+* C: [Viking](https://sourceforge.net/projects/viking/) GPS Desktop application. Linux + Windows (read)
 
 # Websites
 
