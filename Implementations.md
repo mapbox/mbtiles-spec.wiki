@@ -3,6 +3,7 @@
 * [TileStream](http://github.com/mapbox/tilestream)
 * [Mapbox iOS SDK](https://github.com/mapbox/mapbox-ios-sdk) ([example](https://github.com/mapbox/mapbox-ios-example))
 * [GDAL](http://www.gdal.org/frmt_mbtiles.html)
+* node.js: [mbtiles-generator](https://github.com/mapsquare/mbtiles-generator)
 * python: [raster2mb](https://github.com/mapbox/raster2mb) (write)
 * python: [rio-mbtiles](https://github.com/mapbox/rio-mbtiles) (write)
 * python: [mbutil](https://github.com/mapbox/mbutil) (read/write)
