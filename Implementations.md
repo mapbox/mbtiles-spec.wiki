@@ -48,6 +48,7 @@
 * C++: [osgEarth](http://osgearth.org/) (read)
 * iOS/Android/Web: [Fulcrum- mobile field data collection](http://www.fulcrumapp.com/) (read)
 * C: [Viking](https://sourceforge.net/projects/viking/) GPS Desktop application. Linux + Windows (read)
+* python [QTiles](https://github.com/nextgis/QTiles) QGIS plugin
 
 # Websites
 
