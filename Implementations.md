@@ -12,6 +12,7 @@
 * python: [TileCloud](https://github.com/twpayne/tilecloud)
 * python: [servembtiles](https://github.com/monkut/servembtiles) a pure python3 wsgi application for serving MBTiles.
 * python: [gdal2mbtiles](https://github.com/ecometrica/gdal2mbtiles) - convert GDAL-readable datasets into an MBTiles file (write)
+* python: [tpkutils](https://github.com/consbio/tpkutils) (write) - convert ArcGIS tile packages into MBtiles 1.1.
 * proprietary: [Arc2Earth](http://www.arc2earth.com/) (write)
 * python: [mapproxy](http://mapproxy.org/) ([announcement](http://mapproxy.org/blog/new-mapproxy-1.2.0-release/)) (read/write)
 * proprietary: [maperitive](http://maperitive.net/) (write)
