@@ -51,6 +51,7 @@
 * C: [Viking](https://sourceforge.net/projects/viking/) GPS Desktop application. Linux + Windows (read)
 * python: [QTiles](https://github.com/nextgis/QTiles) QGIS plugin (write)
 * Windows: [TilingTools](http://geomixer.ru/index.php/ru/docs/manual/tilingtools) - raster to tiles (read/write)
+* Android: [Vespucci](http://vespucci.io/) Mobile editor for OpenStreetMap (read)
 
 # Websites
 
