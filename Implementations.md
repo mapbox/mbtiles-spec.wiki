@@ -53,6 +53,7 @@
 * python: [QTiles](https://github.com/nextgis/QTiles) QGIS plugin (write)
 * Windows: [TilingTools](http://geomixer.ru/index.php/ru/docs/manual/tilingtools) - raster to tiles (read/write)
 * Android: [Vespucci](http://vespucci.io/) Mobile editor for OpenStreetMap (read)
+* C++: [GPXSee](https://github.com/tumic0/gpxsee) GPS log file viewer and analyzer (read)
 
 # Websites
 
